@@ -20,6 +20,6 @@
     "concurrently": "^10.0.7"
   },
   "dependencies": {
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   }
 }
